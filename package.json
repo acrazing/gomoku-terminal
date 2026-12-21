@@ -23,7 +23,7 @@
     "type": "git",
     "url": "git@github.com:acrazing/gomoku-terminal.git"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@types/benchmark": "^1.0.31",
     "@types/jest": "^24.0.25",
